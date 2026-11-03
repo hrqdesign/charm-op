@@ -105,7 +105,7 @@ export const hunts: Hunt[] = [
         amount: 1,
         mitigation: 0.031,
         img: "https://static.wikia.nocookie.net/tibia/images/2/27/Darklight_Striker.gif/revision/latest?cb=20230613130524&path-prefix=en&format=original",
-        weaknesses: { physical: 0.9, earth: 1.15, fire: 1.25, energy: 0.65, ice: 0.7, death: 1.0, holy: 0.9 },
+        weaknesses: { physical: 0.9, earth: 1.15, fire: 1.15, energy: 0.65, ice: 0.7, death: 1.0, holy: 0.9 },
       },
       {
         name: "Darklight Matter",
@@ -114,7 +114,7 @@ export const hunts: Hunt[] = [
         amount: 1,
         mitigation: 0.0328,
         img: "https://www.tibiawiki.com.br/images/1/19/Darklight_Matter.gif",
-        weaknesses: { physical: 1.1, earth: 1.1, fire: 1.25, energy: 0.6, ice: 0.8, death: 1.0, holy: 1.0 },
+        weaknesses: { physical: 1.1, earth: 1.1, fire: 1.20, energy: 0.6, ice: 0.8, death: 1.0, holy: 1.0 },
       },
       {
         name: "Walking Pillar",
@@ -132,7 +132,7 @@ export const hunts: Hunt[] = [
         amount: 1,
         mitigation: 0.0319,
         img: "https://static.wikia.nocookie.net/tibia/images/3/3b/Darklight_Source.gif/revision/latest?cb=20230613180254&path-prefix=en&format=original",
-        weaknesses: { physical: 1.1, earth: 1.1, fire: 1.15, energy: 0.45, ice: 0.6, death: 1.0, holy: 1.0 },
+        weaknesses: { physical: 1.1, earth: 1.1, fire: 1.1, energy: 0.45, ice: 0.6, death: 1.0, holy: 1.0 },
       },
     ],
   },
