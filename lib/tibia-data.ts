@@ -354,7 +354,7 @@ export const hunts: Hunt[] = [
         kills: 122,
         amount: 1,
         mitigation: 0.0487,
-        img: "https://www.tibiawiki.com.br/images/4/42/Paladin%27s_Apparition.gif",
+        img: "https://www.tibiawiki.com.br/images/0/0e/Paladin%27s_Apparition.gif",
         weaknesses: { physical: 0.8, earth: 1.0, fire: 1.11, energy: 1.0, ice: 0.7, death: 1.2, holy: 0.6 },
       },
       {
@@ -363,7 +363,7 @@ export const hunts: Hunt[] = [
         kills: 122,
         amount: 1,
         mitigation: 0.0487,
-        img: "https://www.tibiawiki.com.br/images/4/42/Knight%27s_Apparition.gif",
+        img: "https://www.tibiawiki.com.br/images/a/ac/Knight%27s_Apparition.gif",
         weaknesses: { physical: 0.5, earth: 1.0, fire: 1.2, energy: 1.0, ice: 0.9, death: 1.2, holy: 1.0 },
       },
       {
@@ -372,7 +372,7 @@ export const hunts: Hunt[] = [
         kills: 122,
         amount: 1,
         mitigation: 0.0439,
-        img: "https://www.tibiawiki.com.br/images/4/42/Druid%27s_Apparition.gif",
+        img: "https://www.tibiawiki.com.br/images/9/98/Druid%27s_Apparition.gif",
         weaknesses: { physical: 1.2, earth: 1.0, fire: 1.2, energy: 1.0, ice: 0.7, death: 1.2, holy: 0.6 },
       },
     ],
