@@ -96,7 +96,7 @@ export const runeIcons: Record<ElementType, string> = {
 
 export const hunts: Hunt[] = [
   {
-    name: "Darklight Core",
+    name: "Darklight",
     monsters: [
       {
         name: "Darklight Striker",
@@ -174,6 +174,47 @@ export const hunts: Hunt[] = [
         mitigation: 0.0478,
         img: "https://www.tibiawiki.com.br/images/8/8f/Darklight_Construct.gif",
         weaknesses: { physical: 1.15, earth: 0.9, fire: 0.45, energy: 1.05, ice: 1.05, death: 1.2, holy: 0.6 },
+      },
+    ],
+  },
+  {
+    name: "Putrefactory",
+    monsters: [
+      {
+        name: "Oozing Carcass",
+        hp: 27500,
+        kills: 660,
+        amount: 1,
+        mitigation: 0.0497,
+        img: "https://www.tibiawiki.com.br/images/c/c5/Oozing_Carcass.gif",
+        weaknesses: { physical: 1.0, earth: 1.2, fire: 1.10, energy: 0.75, ice: 0.65, death: 0.6, holy: 1.25 },
+      },
+      {
+        name: "Meandering Mushroom",
+        hp: 29100,
+        kills: 599,
+        amount: 1,
+        mitigation: 0.0512,
+        img: "https://www.tibiawiki.com.br/images/0/09/Meandering_Mushroom.gif",
+        weaknesses: { physical: 1.0, earth: 1.2, fire: 1.10, energy: 0.75, ice: 0.6, death: 0.5, holy: 1.15 },
+      },
+      {
+        name: "Rotten Man-Maggot",
+        hp: 31100,
+        kills: 493,
+        amount: 1,
+        mitigation: 0.0439,
+        img: "https://www.tibiawiki.com.br/images/0/0d/Rotten_Man-Maggot.gif",
+        weaknesses: { physical: 1.0, earth: 1.15, fire: 1.10, energy: 0.45, ice: 0.6, death: 0.7, holy: 1.15 },
+      },
+      {
+        name: "Sopping Carcass",
+        hp: 32700,
+        kills: 352,
+        amount: 1,
+        mitigation: 0.0526,
+        img: "https://www.tibiawiki.com.br/images/f/f3/Sopping_Carcass.gif",
+        weaknesses: { physical: 1.0, earth: 1.15, fire: 1.05, energy: 0.65, ice: 0.5, death: 0.5, holy: 1.2 },
       },
     ],
   },
