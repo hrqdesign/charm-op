@@ -137,6 +137,47 @@ export const hunts: Hunt[] = [
     ],
   },
   {
+    name: "Dark Thais",
+    monsters: [
+      {
+        name: "Converter",
+        hp: 29600,
+        kills: 467,
+        amount: 1,
+        mitigation: 0.0531,
+        img: "https://www.tibiawiki.com.br/wiki/Arquivo:Converter.gif",
+        weaknesses: { physical: 1.2, earth: 0.9, fire: 0.75, energy: 1.1, ice: 1.0, death: 1.15, holy: 0.65 },
+      },
+      {
+        name: "Darklight Emitter",
+        hp: 27500,
+        kills: 550,
+        amount: 1,
+        mitigation: 0.0487,
+        img: "https://www.tibiawiki.com.br/wiki/Arquivo:Darklight_Emitter.gif",
+        weaknesses: { physical: 1.15, earth: 0.95, fire: 0.6, energy: 1.1, ice: 1.0, death: 1.2, holy: 0.75 },
+      },
+      {
+        name: "Wandering Pillar",
+        hp: 37000,
+        kills: 389,
+        amount: 1,
+        mitigation: 0.0415,
+        img: "https://www.tibiawiki.com.br/wiki/Arquivo:Wandering_Pillar.gif",
+        weaknesses: { physical: 1.15, earth: 1.0, fire: 0.4, energy: 1.1, ice: 1.0, death: 1.15, holy: 0.5 },
+      },
+      {
+        name: "Darklight Construct",
+        hp: 32200,
+        kills: 304,
+        amount: 1,
+        mitigation: 0.0478,
+        img: "https://www.tibiawiki.com.br/wiki/Arquivo:Darklight_Construct.gif",
+        weaknesses: { physical: 1.15, earth: 0.9, fire: 0.45, energy: 1.05, ice: 1.05, death: 1.2, holy: 0.6 },
+      },
+    ],
+  },
+  {
     name: "Jaded Roots",
     monsters: [
       {
