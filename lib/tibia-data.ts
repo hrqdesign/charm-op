@@ -137,7 +137,7 @@ export const hunts: Hunt[] = [
     ],
   },
   {
-    name: "Dark Thais",
+    name: "Gloom Pillars",
     monsters: [
       {
         name: "Converter",
@@ -145,7 +145,7 @@ export const hunts: Hunt[] = [
         kills: 467,
         amount: 1,
         mitigation: 0.0531,
-        img: "https://www.tibiawiki.com.br/wiki/Arquivo:Converter.gif",
+        img: "https://www.tibiawiki.com.br/images/3/32/Converter.gif",
         weaknesses: { physical: 1.2, earth: 0.9, fire: 0.75, energy: 1.1, ice: 1.0, death: 1.15, holy: 0.65 },
       },
       {
@@ -154,7 +154,7 @@ export const hunts: Hunt[] = [
         kills: 550,
         amount: 1,
         mitigation: 0.0487,
-        img: "https://www.tibiawiki.com.br/wiki/Arquivo:Darklight_Emitter.gif",
+        img: "https://www.tibiawiki.com.br/images/0/05/Darklight_Emitter.gif",
         weaknesses: { physical: 1.15, earth: 0.95, fire: 0.6, energy: 1.1, ice: 1.0, death: 1.2, holy: 0.75 },
       },
       {
@@ -163,7 +163,7 @@ export const hunts: Hunt[] = [
         kills: 389,
         amount: 1,
         mitigation: 0.0415,
-        img: "https://www.tibiawiki.com.br/wiki/Arquivo:Wandering_Pillar.gif",
+        img: "https://www.tibiawiki.com.br/images/a/a2/Wandering_Pillar.gif",
         weaknesses: { physical: 1.15, earth: 1.0, fire: 0.4, energy: 1.1, ice: 1.0, death: 1.15, holy: 0.5 },
       },
       {
@@ -172,7 +172,7 @@ export const hunts: Hunt[] = [
         kills: 304,
         amount: 1,
         mitigation: 0.0478,
-        img: "https://www.tibiawiki.com.br/wiki/Arquivo:Darklight_Construct.gif",
+        img: "https://www.tibiawiki.com.br/images/8/8f/Darklight_Construct.gif",
         weaknesses: { physical: 1.15, earth: 0.9, fire: 0.45, energy: 1.05, ice: 1.05, death: 1.2, holy: 0.6 },
       },
     ],
