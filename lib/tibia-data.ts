@@ -73,15 +73,15 @@ export const elementIcons: Record<ElementType, string> = {
 }
 
 export const charmIcons: Record<string, string> = {
-  Zap:       "https://tibia.fandom.com/wiki/Special:Redirect/file/Zap.png",
-  Freeze:    "https://tibia.fandom.com/wiki/Special:Redirect/file/Freeze.png",
-  Enflame:   "https://tibia.fandom.com/wiki/Special:Redirect/file/Enflame.png",
-  Poison:    "https://tibia.fandom.com/wiki/Special:Redirect/file/Poison.png",
-  Curse:     "https://tibia.fandom.com/wiki/Special:Redirect/file/Curse.png",
-  Divine:    "https://tibia.fandom.com/wiki/Special:Redirect/file/Divine_Wrath.png",
-  Wound:     "https://tibia.fandom.com/wiki/Special:Redirect/file/Wound.png",
-  Overflux:  "https://tibia.fandom.com/wiki/Special:Redirect/file/Overflux.png",
-  Overpower: "https://tibia.fandom.com/wiki/Special:Redirect/file/Overpower.png",
+  Zap:       "https://tibiapal.com/images/charms/zap.png",
+  Freeze:    "https://tibiapal.com/images/charms/freeze.png",
+  Enflame:   "https://tibiapal.com/images/charms/enflame.png",
+  Poison:    "https://tibiapal.com/images/charms/poison.png",
+  Curse:     "https://tibiapal.com/images/charms/curse.png",
+  Divine:    "https://tibiapal.com/images/charms/divine_wrath.png",
+  Wound:     "https://tibiapal.com/images/charms/wound.png",
+  Overflux:  "https://tibiapal.com/images/charms/overflux.png",
+  Overpower: "https://tibiapal.com/images/charms/overpower.png",
 }
 
 export const runeIcons: Record<ElementType, string> = {
